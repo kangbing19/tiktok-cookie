@@ -1,0 +1,16 @@
+{
+    "manifest_version": 3,
+    "name": "Tiktok Cookie",
+    "version": "1.0",
+    "description": "Xuất cookie từ Tiktok ra file text",
+    "permissions": [
+        "cookies",
+        "activeTab"
+    ],
+    "host_permissions": [
+        "*://*.tiktok.com/*"
+    ],
+    "action": {
+        "default_popup": "popup.html"
+    }
+}
